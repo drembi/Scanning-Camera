@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EasyEDA.3dshapes") (type "KiCad") (uri "${KIPRJMOD}/EasyEDA.3dshapes") (options "") (descr ""))
+)
