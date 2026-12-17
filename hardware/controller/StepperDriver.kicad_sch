@@ -2844,180 +2844,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_DIP_x01"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_DIP_x01"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "dip switch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SW?DIP?x1*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_DIP_x01_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 0.127) (xy 2.3622 1.1684)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_DIP_x01_0_1"
-				(rectangle
-					(start -3.81 2.54)
-					(end 3.81 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "SW_DIP_x01_1_1"
-				(pin passive line
-					(at -7.62 0 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_FET:2N7002"
 			(pin_names
 				(offset 0)
@@ -3951,10 +3777,10 @@
 		(uuid "e21f9d21-9783-42b5-bb32-93c13d6d4e5a")
 	)
 	(junction
-		(at 36.83 88.9)
+		(at 36.83 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0317bcd2-161c-4101-a415-652709683395")
+		(uuid "0227c7c2-a07c-4b37-93e1-2a88ce19894d")
 	)
 	(junction
 		(at 68.58 85.09)
@@ -4005,6 +3831,12 @@
 		(uuid "66ae7bc5-387f-4559-9d82-90eeed6d7be0")
 	)
 	(junction
+		(at 36.83 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c4d878d-3bf6-4026-b167-10e9fca1cc26")
+	)
+	(junction
 		(at 172.72 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4039,12 +3871,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac8dba58-5f92-49ef-a6b1-5759bd2af943")
-	)
-	(junction
-		(at 36.83 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b8166d10-a6c9-4c7f-9ad4-ea9cf4769835")
 	)
 	(junction
 		(at 143.51 92.71)
@@ -4244,26 +4070,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 85.09) (xy 68.58 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19389d99-9881-43a6-b7be-1ea100b05005")
-	)
-	(wire
-		(pts
-			(xy 172.72 142.24) (xy 180.34 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19966083-bfd7-4861-ba62-52918bacefa9")
-	)
-	(wire
-		(pts
 			(xy 68.58 87.63) (xy 68.58 90.17)
 		)
 		(stroke
@@ -4341,16 +4147,6 @@
 			(type default)
 		)
 		(uuid "2f9ed244-a9e8-488b-99c6-2d80c88ca911")
-	)
-	(wire
-		(pts
-			(xy 64.77 88.9) (xy 64.77 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "323e4eea-15a5-45b0-a743-16d61367087f")
 	)
 	(wire
 		(pts
@@ -4444,7 +4240,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 88.9) (xy 36.83 88.9)
+			(xy 34.29 87.63) (xy 36.83 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4464,7 +4260,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 85.09) (xy 48.26 85.09)
+			(xy 34.29 85.09) (xy 36.83 85.09)
 		)
 		(stroke
 			(width 0)
@@ -4674,16 +4470,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 85.09) (xy 36.83 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76dbeaa9-407f-4ea4-be24-98ddf7078ed5")
-	)
-	(wire
-		(pts
 			(xy 68.58 81.28) (xy 68.58 85.09)
 		)
 		(stroke
@@ -4744,6 +4530,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 87.63) (xy 36.83 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "841abe1a-36d8-4726-b3ac-5fc8965fbbef")
+	)
+	(wire
+		(pts
 			(xy 110.49 92.71) (xy 143.51 92.71)
 		)
 		(stroke
@@ -4801,6 +4597,16 @@
 			(type default)
 		)
 		(uuid "8d0e728c-7ac9-4b8b-a65f-028d19e3bc6f")
+	)
+	(wire
+		(pts
+			(xy 36.83 85.09) (xy 68.58 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d836d1f-0571-4981-8dac-7fa2a511d4c0")
 	)
 	(wire
 		(pts
@@ -4991,16 +4797,6 @@
 			(type default)
 		)
 		(uuid "b52c1ebd-d6dd-4357-a089-2ab99b5f6625")
-	)
-	(wire
-		(pts
-			(xy 64.77 87.63) (xy 68.58 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b70f710d-b197-46fc-8200-a0fbb6fb1a73")
 	)
 	(wire
 		(pts
@@ -5214,7 +5010,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 88.9) (xy 64.77 88.9)
+			(xy 36.83 87.63) (xy 68.58 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5336,7 +5132,7 @@
 	)
 	(hierarchical_label "Mot_STDBY"
 		(shape input)
-		(at 34.29 88.9 180)
+		(at 34.29 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5356,17 +5152,6 @@
 		)
 		(uuid "3fa32806-32ca-45e3-9bfb-f8173ae1753d")
 	)
-	(hierarchical_label "Mot_EN"
-		(shape input)
-		(at 34.29 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5e3f305a-3189-4aa6-891e-c3171a74a415")
-	)
 	(hierarchical_label "Out_2B"
 		(shape output)
 		(at 115.57 87.63 0)
@@ -5377,6 +5162,17 @@
 			(justify left)
 		)
 		(uuid "6378ba38-4e32-45ad-923f-c7aaea9f06b6")
+	)
+	(hierarchical_label "Mot_EN"
+		(shape input)
+		(at 34.29 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "694a8dd1-816e-40c6-b5e0-855fabca5920")
 	)
 	(hierarchical_label "Out_1A"
 		(shape output)
@@ -6470,7 +6266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 121.412 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -7598,7 +7394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 141.732 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -8031,85 +7827,6 @@
 			(project "controller"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/71ad201e-bae7-4e06-94c8-8e34590bc554"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 180.34 142.24 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f546346-60f8-431f-b1d2-64b0206f5a44")
-		(property "Reference" "TP5"
-			(at 185.42 140.9699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Voltage Supply"
-			(at 185.42 143.5099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 180.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 180.34 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe0c0578-7c72-4995-8df6-828bd83ddd1d")
-		)
-		(instances
-			(project "controller"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/71ad201e-bae7-4e06-94c8-8e34590bc554"
-					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -10436,85 +10153,6 @@
 			(project "controller"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/71ad201e-bae7-4e06-94c8-8e34590bc554"
 					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_DIP_x01")
-		(at 55.88 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e8ed167c-470f-45a8-896a-e910c7f36305")
-		(property "Reference" "SW1"
-			(at 55.7467 78.994 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_DIP_x01"
-			(at 55.7467 81.534 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_DIP_SPSTx01_Slide_6.7x4.1mm_W7.62mm_P2.54mm_LowProfile"
-			(at 55.88 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
-			(at 55.88 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "90584be3-4b0a-487a-bfcd-f1710f7c82bc")
-		)
-		(pin "1"
-			(uuid "673f8b1b-33f9-4186-8476-f51128797bae")
-		)
-		(instances
-			(project "controller"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/71ad201e-bae7-4e06-94c8-8e34590bc554"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
