@@ -4369,12 +4369,6 @@
 		(uuid "1bc09401-a95d-4375-9dfe-f99ecddf4558")
 	)
 	(junction
-		(at 273.05 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "205544d2-0990-4632-8ebe-85ee55ae20dc")
-	)
-	(junction
 		(at 80.01 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4549,6 +4543,12 @@
 		(uuid "7b8e1fe6-93c5-4d2c-a35d-85386f4e3237")
 	)
 	(junction
+		(at 273.05 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bce77f4-4aea-4df6-aea1-56a1f5903444")
+	)
+	(junction
 		(at 223.52 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4583,12 +4583,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9046466b-be9d-49bb-9ed1-1af2dd5b4ef8")
-	)
-	(junction
-		(at 260.35 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "984335db-27b4-43fb-bba8-18be3be60fee")
 	)
 	(junction
 		(at 260.35 146.05)
@@ -4633,22 +4627,10 @@
 		(uuid "b32b9d5e-8e59-491d-86ac-37c1993f0168")
 	)
 	(junction
-		(at 273.05 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb7939b9-f062-487c-baba-75608019ecaa")
-	)
-	(junction
 		(at 219.71 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be8f66a3-f388-4a77-8006-2a86516a8420")
-	)
-	(junction
-		(at 260.35 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c2ac8b13-0ce1-45ab-a9c0-3383045bc6a1")
 	)
 	(junction
 		(at 39.37 73.66)
@@ -4697,6 +4679,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e597acc8-d6df-4d25-9b80-76ea9e2acdf9")
+	)
+	(junction
+		(at 273.05 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4f8b4d9-14a3-4329-b438-93c2332280e1")
 	)
 	(junction
 		(at 17.78 137.16)
@@ -4793,16 +4781,6 @@
 			(type default)
 		)
 		(uuid "0af08f99-a305-4988-8041-7d7455c1fdd8")
-	)
-	(wire
-		(pts
-			(xy 247.65 118.11) (xy 273.05 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b3a247b-4f04-40f2-94d5-e343b3473552")
 	)
 	(wire
 		(pts
@@ -5046,16 +5024,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 130.81) (xy 273.05 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22a0bbff-80ca-4b15-9f72-16ea730f54f0")
-	)
-	(wire
-		(pts
 			(xy 215.9 31.75) (xy 215.9 50.8)
 		)
 		(stroke
@@ -5133,16 +5101,6 @@
 			(type default)
 		)
 		(uuid "28b2b051-4370-4107-b178-1a26e6cfcfbf")
-	)
-	(wire
-		(pts
-			(xy 273.05 116.84) (xy 273.05 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29043c85-de56-4cac-abba-da8257ef0875")
 	)
 	(wire
 		(pts
@@ -5466,6 +5424,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 130.81) (xy 273.05 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c791f22-f912-4200-aafc-154cf20c173a")
+	)
+	(wire
+		(pts
 			(xy 273.05 146.05) (xy 273.05 147.32)
 		)
 		(stroke
@@ -5746,7 +5714,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 120.65) (xy 273.05 118.11)
+			(xy 273.05 116.84) (xy 273.05 118.11)
 		)
 		(stroke
 			(width 0)
@@ -5973,6 +5941,16 @@
 			(type default)
 		)
 		(uuid "83856455-9d1d-45e1-a74e-5017e13fbf49")
+	)
+	(wire
+		(pts
+			(xy 273.05 130.81) (xy 273.05 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83865f84-6d8b-4866-8d20-4804de1c6632")
 	)
 	(wire
 		(pts
@@ -6206,7 +6184,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 130.81) (xy 273.05 132.08)
+			(xy 273.05 128.27) (xy 273.05 130.81)
 		)
 		(stroke
 			(width 0)
@@ -6376,6 +6354,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 118.11) (xy 273.05 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93508ad-6095-4192-aefd-905c30b7b468")
+	)
+	(wire
+		(pts
 			(xy 257.81 48.26) (xy 269.24 48.26)
 		)
 		(stroke
@@ -6403,16 +6391,6 @@
 			(type default)
 		)
 		(uuid "bd1c8e28-593d-4c8e-bb9c-ef17d07fa832")
-	)
-	(wire
-		(pts
-			(xy 273.05 128.27) (xy 273.05 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd1fc09b-2b2f-4f23-97df-d7e6f9890147")
 	)
 	(wire
 		(pts
@@ -6543,16 +6521,6 @@
 			(type default)
 		)
 		(uuid "cd01b05b-9a59-48c3-9cc8-d85a230b4233")
-	)
-	(wire
-		(pts
-			(xy 247.65 118.11) (xy 247.65 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cdc5941f-d0f3-4f12-aad0-a6bccbf138d6")
 	)
 	(wire
 		(pts
@@ -6806,16 +6774,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 128.27) (xy 247.65 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb18685d-c116-4651-98d2-54dcf8ef7237")
-	)
-	(wire
-		(pts
 			(xy 39.37 73.66) (xy 73.66 73.66)
 		)
 		(stroke
@@ -6873,6 +6831,16 @@
 			(type default)
 		)
 		(uuid "f1019c50-b39b-42fb-9f06-696f8225da5b")
+	)
+	(wire
+		(pts
+			(xy 260.35 118.11) (xy 273.05 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1056820-1a19-4d90-98fc-7a542e3e27d7")
 	)
 	(wire
 		(pts
@@ -7074,6 +7042,16 @@
 		)
 		(uuid "13424031-2aeb-4928-beb9-fc2f8218dc48")
 	)
+	(label "Trigger_M"
+		(at 227.33 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d1183de-435d-44ad-b61f-0764a3a2c135")
+	)
 	(label "EXTCLK_S"
 		(at 182.88 55.88 180)
 		(effects
@@ -7184,16 +7162,6 @@
 		)
 		(uuid "4b3325ba-5be9-4a69-b726-faf573a86f57")
 	)
-	(label "Standby_M"
-		(at 227.33 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4b6593ff-c478-47ff-a214-865eaeee6845")
-	)
 	(label "EXTCLK_M"
 		(at 269.24 45.72 180)
 		(effects
@@ -7284,16 +7252,6 @@
 		)
 		(uuid "61d5d03f-4948-46db-92e2-b318bf7f6eda")
 	)
-	(label "Trigger_M"
-		(at 227.33 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "65bc543a-8d01-43f6-bf32-569bbadd72e4")
-	)
 	(label "PIXCLK"
 		(at 71.12 66.04 180)
 		(effects
@@ -7344,6 +7302,16 @@
 		)
 		(uuid "837ad23a-c92a-4db8-b53c-77be8fdaeb98")
 	)
+	(label "Standby_S"
+		(at 227.33 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "845a2e52-197c-41cd-88dd-e06eb0b56848")
+	)
 	(label "D7"
 		(at 269.24 86.36 180)
 		(effects
@@ -7374,15 +7342,15 @@
 		)
 		(uuid "8b4e76f8-02f0-4e54-acaa-7235608ae08f")
 	)
-	(label "Standby_S"
-		(at 227.33 66.04 0)
+	(label "Standby_M"
+		(at 227.33 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "914702c8-7a38-4cfe-9e06-0672ea1c8709")
+		(uuid "8ec640db-2199-44a1-943e-840df190ce43")
 	)
 	(label "D0"
 		(at 269.24 63.5 180)
@@ -7453,6 +7421,16 @@
 			(justify right bottom)
 		)
 		(uuid "a53de097-e5cf-4a61-8152-7b222a3cddb8")
+	)
+	(label "Trigger_S"
+		(at 227.33 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a93f23c0-14f0-474d-bd56-96f536c52907")
 	)
 	(label "D3"
 		(at 269.24 73.66 180)
@@ -7543,16 +7521,6 @@
 			(justify right bottom)
 		)
 		(uuid "eef9731f-39be-4ff6-9d8c-fe469eefa0bc")
-	)
-	(label "Trigger_S"
-		(at 227.33 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f0782e68-1505-4ddd-831f-198199fbeba1")
 	)
 	(label "EXTCLK_M"
 		(at 182.88 53.34 180)
@@ -9150,88 +9118,6 @@
 			(project "Camera"
 				(path "/6a393f14-636c-4534-9a01-739cfb655054"
 					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 247.65 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "587545e7-1c55-4850-8d7b-59c116578921")
-		(property "Reference" "C11"
-			(at 251.46 123.1899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2uF"
-			(at 251.46 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 248.6152 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 247.65 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6a1fd531-1f9d-4e68-9ebf-0f3a08e8f98d")
-		)
-		(pin "1"
-			(uuid "6b3c3df7-6ab4-427c-a9dc-45842f800fcc")
-		)
-		(instances
-			(project "Camera"
-				(path "/6a393f14-636c-4534-9a01-739cfb655054"
-					(reference "C11")
 					(unit 1)
 				)
 			)

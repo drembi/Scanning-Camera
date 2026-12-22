@@ -566,7 +566,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "grebel/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -581,7 +581,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "controller.csv",
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -750,7 +750,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "#PWR6,#PWR44,D1,J6,R4,GND1,Q1,C5,C10,C32-34,TP1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
