@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "cb4a34b6-1a77-4c0c-a2af-4f153585a2fe")
 	(paper "A4")
+	(title_block
+		(title "Stepper Motor Connection")
+		(date "2026-12-14")
+		(company "ECET230")
+		(comment 1 "Professor Hansis")
+		(comment 2 "David Rebisz, Kreena Bhatt")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x04"
 			(pin_names
@@ -852,18 +859,7 @@
 		)
 		(uuid "f2bc16a8-502d-439c-8dbd-8ba7813cb79d")
 	)
-	(hierarchical_label "In_A2"
-		(shape output)
-		(at 52.07 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "29e4222b-1ec2-44e6-889a-37c8009d291d")
-	)
-	(hierarchical_label "In_A1"
+	(hierarchical_label "In_B2"
 		(shape output)
 		(at 52.07 48.26 180)
 		(effects
@@ -872,20 +868,9 @@
 			)
 			(justify right)
 		)
-		(uuid "d5ae14e2-321c-4fa0-9adc-06e4f1095ca6")
+		(uuid "23fd6cd5-1fcd-4bc0-9e02-f16f94011c64")
 	)
-	(hierarchical_label "In_B2"
-		(shape output)
-		(at 52.07 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "da3d29b4-a62d-44c5-8791-261fbe5789d2")
-	)
-	(hierarchical_label "In_B1"
+	(hierarchical_label "In_A1"
 		(shape output)
 		(at 52.07 81.28 180)
 		(effects
@@ -894,7 +879,29 @@
 			)
 			(justify right)
 		)
-		(uuid "e9475c84-38fd-4464-aade-84d4c08a547f")
+		(uuid "4f0a1f65-8db2-4f5f-89f0-86f48fc7cd58")
+	)
+	(hierarchical_label "In_A2"
+		(shape output)
+		(at 52.07 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87d2379f-0bae-4286-b0a6-9899e12f426b")
+	)
+	(hierarchical_label "In_B1"
+		(shape output)
+		(at 52.07 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df5af2d4-9863-4982-8378-4fe0047eb568")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1095,7 +1102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 68.2752 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1255,7 +1262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 84.7852 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1493,7 +1500,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 67.0052 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1575,7 +1582,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
 			(at 84.7852 66.04 0)
 			(hide yes)
 			(show_name no)
